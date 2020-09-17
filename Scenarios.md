@@ -1,0 +1,1 @@
+This page lists all the scenarios written about the environment. The scenarios are mostly in Estonian, however some are also intended for English-speaking users.
