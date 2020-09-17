@@ -10,5 +10,5 @@ This wiki is created to document the process of the creation of this new environ
 1. Ethnographic Interviews
 2. Scenarios
 3. User Stories
-4. Logo Designs
+4. Logo
 5. Environment's Structure
