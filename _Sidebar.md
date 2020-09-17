@@ -1,6 +1,6 @@
 # [Home](https://github.com/centre-for-educational-technology/evkk/wiki/Home)
 ## [Ethnographic Interviews](https://github.com/centre-for-educational-technology/evkk/wiki/Ethnographic-Interviews)
-## Personas
+## [Personas](https://github.com/centre-for-educational-technology/evkk/wiki/Personas)
 ## Scenarios
 ## User Stories
 ## [Logo](https://github.com/centre-for-educational-technology/evkk/wiki/Logo)
