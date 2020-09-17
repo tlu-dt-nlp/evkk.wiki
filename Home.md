@@ -11,6 +11,6 @@ This wiki is created to document the process of the creation of this new environ
 2. Personas
 3. Scenarios
 4. User Stories
-5. Logo
+5. [Logo](https://github.com/centre-for-educational-technology/evkk/wiki/Logo)
 6. Environment's Structure
 7. Demos
