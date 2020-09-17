@@ -8,7 +8,9 @@ This wiki is created to document the process of the creation of this new environ
 
 ## Table of Contents
 1. Ethnographic Interviews
-2. Scenarios
-3. User Stories
-4. Logo
-5. Environment's Structure
+2. Personas
+3. Scenarios
+4. User Stories
+5. Logo
+6. Environment's Structure
+7. Demos
