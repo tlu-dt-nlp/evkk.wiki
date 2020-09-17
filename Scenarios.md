@@ -1,7 +1,7 @@
 This page lists all the scenarios written about the environment. The scenarios are mostly in Estonian, however some are also intended for English-speaking users.
 
 # Table of Contents
-* Stsenaarium nr 1: Eesti keele õpetaja loob uues keeleõppekeskkonnas õpperühma
+* [Stsenaarium nr 1: Eesti keele õpetaja loob uues keeleõppekeskkonnas õpperühma](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#stsenaarium-nr-1-eesti-keele-%C3%B5petaja-loob-uues-keele%C3%B5ppekeskkonnas-%C3%B5pper%C3%BChma)
 
 ***
 
