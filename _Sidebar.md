@@ -4,5 +4,5 @@
 ## [Scenarios](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios)
 ## [User Stories](https://github.com/centre-for-educational-technology/evkk/wiki/User-Stories)
 ## [Logo](https://github.com/centre-for-educational-technology/evkk/wiki/Logo)
-## Environment's Structure
+## [Environment Structure](https://github.com/centre-for-educational-technology/evkk/wiki/Environment-Structure)
 ## [Demos](https://github.com/centre-for-educational-technology/evkk/wiki/Demos)
