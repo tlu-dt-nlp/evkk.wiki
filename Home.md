@@ -7,10 +7,10 @@ However, the corpus is going to be part of the Estonian Language Learning, Teach
 This wiki is created to document the process of the creation of this new environment.
 
 ## Table of Contents
-* Ethnographic Interviews
-* Personas
-* Scenarios
-* User Stories
+* [Ethnographic Interviews](https://github.com/centre-for-educational-technology/evkk/wiki/Ethnographic-Interviews)
+* [Personas](https://github.com/centre-for-educational-technology/evkk/wiki/Personas)
+* [Scenarios](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios)
+* [User Stories](https://github.com/centre-for-educational-technology/evkk/wiki/User-Stories)
 * [Logo](https://github.com/centre-for-educational-technology/evkk/wiki/Logo)
-* Environment's Structure
+* [Environment Structure](https://github.com/centre-for-educational-technology/evkk/wiki/Environment-Structure)
 * [Demos](https://github.com/centre-for-educational-technology/evkk/wiki/Demos)
