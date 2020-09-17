@@ -1,0 +1,1 @@
+Here are the user stories - short sentences featuring typical user's behaviour on the site.
