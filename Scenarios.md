@@ -31,11 +31,16 @@ This page lists all the scenarios written about the environment. The scenarios a
 
 
 ## Stsenaarium nr 1: Eesti keele õpetaja loob uues keeleõppekeskkonnas õpperühma
-Riina on eesti keele õpetaja ühes Tallinna vene õppekeelega koolis. Kuigi ta on seal töötanud juba ligi 10 aastat, otsib ta tihti keeletunde ette valmistades uusi õppematerjale juba olemasolevate kõrvale. Lisaks püüab ta ennast jätkuvalt arendada ning olla kursis viimaste trendidega keeleõppes.
-Eilsel digitaalseid õppevaramuid tutvustaval täiendkoolitusel nägi Riina mitut huvipakkuvat veebikeskkonda, mida täiendavalt uurida. Ta vaatab oma märkmeid ja võtab brauseris esmalt lahti TLÜ eesti vahekeele korpuse keeleõppekeskkonna ELLE, sest talle näis koolitusel, et see keskkond spetsialiseerub just keeleõppele, kuid sisaldab ka korpusanalüüsi ja tekstikorrektuuri vahendeid.
-Ta suunatakse keskkonna eestikeelsele avalehele, kust ta loeb lühikest sissejuhatust, veendumaks, et ta on õiges kohas. Ta jätab keskkonda tutvustava video vahele ning kerib kiirelt läbi selle all lühidalt välja toodud keskkonna erinevate kasutusvõimaluste tutvustuste. Riinale jääb muuhulgas silma oma õpperühmade koostamise võimalus ning ta klõpsab sellel, et lähemalt uurida. 
+Riina on eesti keele õpetaja ühes Tallinna vene õppekeelega koolis. Kuigi ta on seal töötanud juba ligi 10 aastat, otsib ta tihti keeletunde ette valmistades uusi õppematerjale juba olemasolevate kõrvale. Lisaks püüab ta ennast jätkuvalt arendada ning olla kursis viimaste trendidega keeleõppes.  
+
+Eilsel digitaalseid õppevaramuid tutvustaval täiendkoolitusel nägi Riina mitut huvipakkuvat veebikeskkonda, mida täiendavalt uurida. Ta vaatab oma märkmeid ja võtab brauseris esmalt lahti TLÜ eesti vahekeele korpuse keeleõppekeskkonna ELLE, sest talle näis koolitusel, et see keskkond spetsialiseerub just keeleõppele, kuid sisaldab ka korpusanalüüsi ja tekstikorrektuuri vahendeid.  
+
+Ta suunatakse keskkonna eestikeelsele avalehele, kust ta loeb lühikest sissejuhatust, veendumaks, et ta on õiges kohas. Ta jätab keskkonda tutvustava video vahele ning kerib kiirelt läbi selle all lühidalt välja toodud keskkonna erinevate kasutusvõimaluste tutvustuste. Riinale jääb muuhulgas silma oma õpperühmade koostamise võimalus ning ta klõpsab sellel, et lähemalt uurida.   
+
 Talle avaneb sisse logimise ja registreerumise aken. Ta näeb oma rõõmuks, et keskkond on talle tasuta ning et seal saab lisaks sisse logida ja registreeruda nii Google’i kui ka HarID kontoga. Kuna ta on harjunud eKooli sisse logima HarID abil, siis kasutab ta siingi seda võimalust. Lisaks valib ta omale õpetaja rolli ning märgib seejärel üles ka oma õppeasutuse. 
-Sisse logides ootab Riinat ees aken tervitusega. Ta klõpsab läbi lühikese kasutajaliidese tutvustuse, et teada, mis kus asub. Seejärel liigub ta oma profiilile, et õpperühmade loomisega tutvust teha. Ta klõpsab läbi ka teised profiili alamlehed, vaatab üle oma andmed ning otsustab, et ei soovi hetkel kuvada filoloogi lisavõimalusi. Lõpuks jõuab Riina ka õpperühmade loomiseni. 
+  
+Sisse logides ootab Riinat ees aken tervitusega. Ta klõpsab läbi lühikese kasutajaliidese tutvustuse, et teada, mis kus asub. Seejärel liigub ta oma profiilile, et õpperühmade loomisega tutvust teha. Ta klõpsab läbi ka teised profiili alamlehed, vaatab üle oma andmed ning otsustab, et ei soovi hetkel kuvada filoloogi lisavõimalusi. Lõpuks jõuab Riina ka õpperühmade loomiseni.
+
 Ta otsustab teha rühma oma õpilastele, et nendele järgmises tunnis lehel leiduvaid materjale jagada. Rühma loomine läheb Riinal kiirelt. Ta lisab rühma nimele ja kirjeldusele lisaks ka pildi oma õpilaste viimasest ekskursioonist. Rühm loodud, kopeerib ta saadud liitumiskoodi, et see järgmise tunni ettevalmistuseks eKoolis õpilastele saata.
 
 **Küsimused**
@@ -50,10 +55,15 @@ Ta otsustab teha rühma oma õpilastele, et nendele järgmises tunnis lehel leid
 
 ## Stsenaarium nr 2: Eesti keele õpetaja jagab õpilastele keeleõppekeskkonnas harjutusi
 Ühes Tallinna vene õppekeelega koolis eesti keelt õpetav Riina on ELLE keskkonnaga juba tutvust teinud. Hiljuti registreeris ta ennast selles keskkonnas õpetajaks ning lõi õpperühma oma õpilastele. Nüüd tundi alustades küsib ta üle, kas kõik said rühmaga liitumise kutse kätte ja on lehele ka konto loonud. Kuna mõni õpilane on eKooli teavituse maha maganud, siis tutvustab ta lühidalt keskkonda ja selle kasutamise võimalusi, kirjutab rühma liitumiskoodi tahvlile ja laseb neil paar minutit teistele järele jõuda. 
+
 Samal ajal otsib Riina oma profiililt salvestatud materjalide seast üles ühe kõnekäändude õppematerjali. Ta kopeerib selle materjali lingi, läheb õpperühma lehele ning jagab materjali rühmaga. Seejärel uurib ta õpilastelt, kas nad said harjutuse kätte, ning saab teada, et juba registreerunud õpilased said lehel teavituse, et neile on uus ülesanne jagatud. Riina kirjeldab lühidalt harjutust, kus tuleb kõnekäänud nende selgitustega ühendada, ning palub õpilastel tööle asuda.
+
 Kuniks õpilased kõnekäändude ühendamise kallal töötavad, võtab ka Riina harjutuse lahti ning klõpsab selle all vastavale andmesildile, et leida veel sarnase teemaga harjutusi. Avanenud lehel sirvib Riina teisi kõnekäändusid käsitlevaid harjutusi ning avab ühe, kus kirjelduse järgi peavad õpilased kirjutama ligikaudu 100-sõnalise lühiloo etteantud kõnekäänu põhjal. Ta näeb, et selle ülesande on koostanud sama õpetaja, kes oli eelmisegi harjutuse autor. Ta läheb selle õpetaja profiilile ning hakkab tema järgijaks, et teinegi kord tema koostatud ülesandeid kiiremini üles leida. 
+
 Kui esimene harjutamiseks antud ülesanne on klassis läbi arutatud, kopeerib Riina õpilastele järgmise harjutuse lingi õpperühma. Sel korral annab ta neile aga rohkem aega, et nad saaksid loovülesande kallal veidi nuputada.
+
 Viimase ülesande tulemusi vaatavad nad samuti kõik koos, kuid seekord kuvab Riina esmalt tahvlile õpperühma alt leitavad koondtulemused ning näitab õpilastele graafikut, millel nende kirjutatud tekstid on erinevate tunnuste alusel tinglikesse gruppidesse jaotunud. Õpilastele pakub lõbu näha, kes kellega graafikul lähestikku sattunud on, ning koos vaadatakse ka kirjutisi, mis antud tulemuse aluseks. Selgub, et kirjutiste gruppideks koondumisel on mitu põhjust. Näiteks on osa õpilasi valinud sama kõnekäänu, mõned kasutanud sarnast kõnepruuki, teised jällegi kirjutanud eriti pika loo.
+
 Kui tekstide analüüsimine on ennast ammendanud, jagab Riina õpilastele ka mõned harjutused koduseks nuputamiseks ning julgustab neid tekkivate küsimuste korral ka harjutuse alla kommentaari lisama, sest see on nähtav ainult õpperühma õpetajale endale.
 
 **Küsimused**
@@ -68,9 +78,13 @@ Kui tekstide analüüsimine on ennast ammendanud, jagab Riina õpilastele ka mõ
 
 ## Stsenaarium nr 3: Eesti keele õpetaja analüüsib oma õpilaste tulemusi
 Vene keskkoolis eesti keelt õpetav Riina on ELLE keskkonda kasutanud juba ligi kuu aega. Keskkonda kasutades jagab ta igaks tunniks oma õpilastele koju mõningaid kordamisharjutusi. Õpilastele jagatud ülesannetega on talle kogunenud üpris palju erinevat tüüpi tekste ning Riinale näib, et tema õpilaste keeleoskustase on üpris erinev ning mõni võib vajada täiendavat järeleaitamist.
+
 Ta otsustab õpperühma tulemusi vaadata, et veenduda oma tähelepanekus. Viimase tunni kirjutiste analüüsi vaadates näeb ta, et kolmel õppijal on käesoleva teemaga jätkuvalt probleeme, samas kui teiste tulemused on võrreldes eelneva kodutööga märgatavalt paranenud. Riina uurib ka varasemate ülesannete tulemusi, et näha, millise õppetüki ja millist tüüpi harjutuste juures on neil samadel õpilastel läinud paremini. 
+
 Ta märkab, et üks neist on varasemalt jagatud mängulist ülesannet teinud läbi mitu korda, et saada täiuslik tulemus. Teised kaks on jällegi üpris hästi hakkama saanud lünkteksti täites. Riina otsib õppevara alamlehelt ühe teemat toetava mängulise harjutuse ja ühe sama sisuga lünkteksti ning jagab need vastavatele õpilastele.
+
 Lisaks vaatab Riina ka üle, millist tüüpi vigu on tema õpilased keskkonna hinnangul viimaste loovkirjutiste juures teinud, ning märkab, et valdavuses on sõnajärjevead. Ta avab graafiku tulbale klõpsates mõned vastava veamärgendusega tekstid ning näeb, et nende seas on ka üks kirjutis, kus õpilane oli automaatanalüüsil esile kerkinud vea kohta kommentaari kirjutanud. Riina on vastuseks märkinud, et selles kontekstis võib lause jääda ka nii, nagu on, ning toonud vastuses välja mõned näitelaused, kus sõnapaar just sellises järjestuses paikneb.
+
 Seejärel jätab ta selle teksti kõrvale ning otsustab oma analüüsi veidi kitsendada. Nüüd valib Riina ainult sõnajärjevigu sisaldavad tekstid ning laseb need järjestada hoopis lauseosiste funktsioonide järgnevuse alusel. Kuna valdavuses on määruse ja aluse kooskasutamine enne öeldist, siis otsustab Riina sellele järgnevas tunnis veidi rohkem tähelepanu pöörata, sest seda viga oli teinud suurem osa tema õpilastest.
 
 **Küsimused**
@@ -85,10 +99,15 @@ Seejärel jätab ta selle teksti kõrvale ning otsustab oma analüüsi veidi kit
 
 ## Stsenaarium nr 4: Eesti filoloog analüüsib korpuses sisalduvat keelematerjali
 Marika on filoloogiharidusega eesti keele õpetaja ja lektor. Ta on aastaid kasutanud oma õpilaste tekstidest koostatud korpust, et luua täiendavaid õppematerjale. Lisaks on ta oma õppijate tekste uurides avastanud mitu huvitavat seaduspära, mille põhjal on ta kirjutanud konverentsi- ja ajakirjaartikleid.
+
 Ta õpetab valdavalt B2- ja C1-taseme õppijaid, kuid aeg-ajalt puutub kokku ka päris algajate, A1-taseme keeleõppijatega. Hiljuti kolleegiga vesteldes tekkis mõte koostada keeleõpik just algajatele täiskasvanud keeleõppijatele, kelle seas nägid nad valdavalt uussisserändajaid ja välistudengeid.
+
 Selle jaoks tahab Marika uurida, milliseid harjutusi algajad keeleõppijad armastavad ja millised teemad neid kõige enam huvitavad. Nii teab ta, kuidas ta peaks oma õpiku üles ehitama. Kuna tema tekstikorpuses pole algajate tase esindatud, siis otsustab ta lahti võtta keeleõppijaid, õpetajaid ja uurijaid ühendava lehekülje ELLE, millest ta hiljutisel keeletehnoloogia konverentsil kuulis ja mida ta töötoas ka katsetada sai.
+
 Lehele minnes otsib ta esmalt üles korpusanalüüsi võimalused ning valib analüüsiks A1-taseme tekstikorpuse. Avanenud analüüsivalikute seast valib ta sõnaloendi ning uurib juba mõne hetke pärast saadud tulemusi. Ta sorteerib sõnaloendit sõnaliikide järgi ning lisab ka sõnasageduse alampiiri. Kuna ta polnud sisse loginud, siis laeb ta saadud tulemuse endale alla, et seda peatselt edasi uurida.
+
 Seejärel läheb Marika otsima algajate õppijate lemmikharjutusi. Ta suundub lehe statistikat uurima ning märkab kohe, et saab tulemusi filtreerida vastavalt sellele, mis teda enim huvitab. Marika valib, et tahab näha statistikat algajate keeleõppijate kohta ning lisab teiseks filtriks harjutuste tüübi. Ilmunud graafikul klõpsab ta tulpadel, et vaadata ka harjutuste näiteid. Ta vaatab, kuidas graafik veidi muutub, kui ta määrab algandmete lisamise ajaks viimase aasta, kuid soovib seejärel uuesti kuvada tulemused läbi aja. 
+
 Marika otsustab nüüd filtreerida harjutusi hoopis ülesande sisu põhjal. Ta märkab, et algajatele õppijatele pakuvad kõige enam huvi harjutused küsimuste ja tervitustega, mida ta oligi eeldanud, kuid märkab, et ka grammatika on olulisel määral esindatud. Marika salvestab ka need graafikud omale hilisemaks uurimiseks ning läheb tagasi tekstianalüüsi juurde, et leida üles ka algajate kõige sagedasemad veakohad.
 
 **Küsimused**
