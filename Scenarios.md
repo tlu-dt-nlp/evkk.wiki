@@ -2,6 +2,23 @@ This page lists all the scenarios written about the environment. The scenarios a
 
 # Table of Contents
 * [Stsenaarium nr 1: Eesti keele õpetaja loob uues keeleõppekeskkonnas õpperühma](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#stsenaarium-nr-1-eesti-keele-%C3%B5petaja-loob-uues-keele%C3%B5ppekeskkonnas-%C3%B5pper%C3%BChma)
+* [Stsenaarium nr 2: Eesti keele õpetaja jagab õpilastele keeleõppekeskkonnas harjutusi](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#stsenaarium-nr-2-eesti-keele-%C3%B5petaja-jagab-%C3%B5pilastele-keele%C3%B5ppekeskkonnas-harjutusi)
+* [Stsenaarium nr 3: Eesti keele õpetaja analüüsib oma õpilaste tulemusi](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#stsenaarium-nr-3-eesti-keele-%C3%B5petaja-anal%C3%BC%C3%BCsib-oma-%C3%B5pilaste-tulemusi)
+* [Stsenaarium nr 4: Eesti filoloog analüüsib korpuses sisalduvat keelematerjali](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#stsenaarium-nr-4-eesti-filoloog-anal%C3%BC%C3%BCsib-korpuses-sisalduvat-keelematerjali)
+* [Stsenaarium nr 5: Eesti filoloog koostab uue korpuspõhise keeleharjutuse](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#stsenaarium-nr-5-eesti-filoloog-koostab-uue-korpusp%C3%B5hise-keeleharjutuse)
+* [(EST) Stsenaarium nr 6: Õpilane liitub uues keeleõppekeskkonnas õpperühmaga](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#est-stsenaarium-nr-6-%C3%95pilane-liitub-uues-keele%C3%B5ppekeskkonnas-%C3%B5pper%C3%BChmaga)
+* [(ENG) Scenario nr 6: Student joins an online study group in a new language learning environment](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#eng-scenario-nr-6-student-joins-an-online-study-group-in-a-new-language-learning-environment)
+* [(EST) Stsenaarium nr 7: Välistudeng alustab iseseisvalt eesti keele õpet](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#est-stsenaarium-nr-7-v%C3%A4listudeng-alustab-iseseisvalt-eesti-keele-%C3%B5pet)
+* [(ENG) Scenario nr 7: A foreign student starts to learn Estonian on his own](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#eng-scenario-nr-7-a-foreign-student-starts-to-learn-estonian-on-his-own)
+* [(EST) Stsenaarium nr 8: Välistudeng õpib regulaarselt eesti keelt](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#est-stsenaarium-nr-8-v%C3%A4listudeng-%C3%B5pib-regulaarselt-eesti-keelt)
+* [(ENG) Scenario nr 8: A foreign student is learning Estonian regularly](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#eng-scenario-nr-8-a-foreign-student-is-learning-estonian-regularly)
+* [(EST) Stsenaarium nr 9: Õpilane esitab parandatud harjutust mitu korda](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#est-stsenaarium-nr-9-%C3%95pilane-esitab-parandatud-harjutust-mitu-korda)
+* [(ENG) Scenario nr 9: Student submits an exercise several times](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#eng-scenario-nr-9-student-submits-an-exercise-several-times)
+* [(EST) Stsenaarium nr 10: Õpilane kontrollib oma eestikeelse teksti korrektsust](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#est-stsenaarium-nr-10-%C3%95pilane-kontrollib-oma-eestikeelse-teksti-korrektsust)
+* [(ENG) Scenario nr 10: Student wants to produce a text with proper use of Estonian](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#eng-scenario-nr-10-student-wants-to-produce-a-text-with-proper-use-of-estonian)
+* [Stsenaarium nr 11: Emakeelekõneleja leiab juhuslikult tekstikorrektuuri keskkonna](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#stsenaarium-nr-11-emakeelek%C3%B5neleja-leiab-juhuslikult-tekstikorrektuuri-keskkonna)
+* [Stsenaarium nr 12: Emakeelekõneleja kontrollib oma eestikeelset teksti automaatkorrektoriga](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#stsenaarium-nr-12-emakeelek%C3%B5neleja-kontrollib-oma-eestikeelset-teksti-automaatkorrektoriga)
+* [Stsenaarium nr 13: Emakeelekõneleja täiendab regulaarselt oma keelekasutust](https://github.com/centre-for-educational-technology/evkk/wiki/Scenarios#stsenaarium-nr-13-emakeelek%C3%B5neleja-t%C3%A4iendab-regulaarselt-oma-keelekasutust)
 
 ***
 
