@@ -1,1 +1,1 @@
-Here are links to different demos showcasing some of the sites functionalities.
+Here are the links to different demos showcasing some of the site's functionalities.
