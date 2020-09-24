@@ -1,6 +1,8 @@
 Here are the links to different demos showcasing some of the site's functionalities.
 
-## [Tekstihindaja / Writing evaluation tool](http://minitorn.tlu.ee/~jaagup/oma/too/20/09/tasemed2.php)
+## Tekstihindaja / Writing evaluation tool
+
+http://minitorn.tlu.ee/~jaagup/oma/too/20/09/tasemed2.php
 
 Demorakendus prognoosib eestikeelse teksti vastavust riiklikult hinnatavatele keeleoskustasemetele: A2 - esmane keeleoskus, B1 - suhtluslävi, B2 - edasijõudnu, C1 - vaba suhtlus.
 
