@@ -1,5 +1,7 @@
 User stories are sentences featuring typical user behavior on the site. These user stories focus around the teachers ("Õpetaja") and students ("Õppija"), but will be directed to all users ("Kasutaja") if they can be generalized for either user group.
 
+***
+
 1. Õpetajana soovin keskkonda sisse logida selleks, et saada omi materjale koostada, kursusi luua ja salvestada oma õpilaste tulemusi.
 2. Õpetajana soovin luua kursuse selleks, et ma saaksin kõigile oma õpilastele korraga materjale jagada ja näha nende tehtud tööde tulemusi.
 3. Õpetajana soovin lisada kursusele kirjelduse, selleks et ma saaksin veenduda, et võtan lahti õige rühma vaate.
