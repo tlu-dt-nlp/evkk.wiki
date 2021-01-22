@@ -9,13 +9,15 @@ Demorakendus prognoosib eestikeelse teksti vastavust riiklikult hinnatavatele ke
 Hindamismudelid on koostatud eesti keele tasemeeksamite kirjutiste statistilise analüüsi põhjal ja rühmitasid ristvalideerimisel õigesti 91%-97% tekstidest. Kõige tulemuslikum on eri tüüpi keelelisi tunnuseid kombineeriv koondmudel.
 
 Hetkel võtab rakendus hindamisel arvesse kolme teksti mõõdet:
-1) pindmine ehk üldine keerukus (teksti, sõnade ja lausete pikkus);
+1) üldine keerukus (teksti, sõnade ja lausete pikkus);
 2) sõnavara (sõnavara mitmekesisus, ulatus, tihedus ja abstraktsus);
 3) morfoloogia ehk vormikasutus (sõnaliikide ja muutevormide osakaalud ning rohkus).
 
 Edaspidi on plaanis arvestada ka süntaksi ehk lauseehitusega ning õigekirja- ja grammatikavigadega.
 
 Kuna hindamismudelite aluseks on eksamikirjutised, ei ole need samavõrd usaldusväärsed näiteks kodus abivahendeid kasutades kirjutatud tekstide taseme määramisel. Kohandame rakendust eri kirjutamisolukordade jaoks.
+
+NB! Rakendus ei salvesta hinnatavaid tekste. Siiski ei soovita me tekstiväljale sisestada tundlikke isikuandmeid.
 
 * * *
 
@@ -31,5 +33,7 @@ Currently, three feature sets are used:
 Henceforth, we are also planning to take info account the syntactic (sentence structure) features as well as spelling and grammar errors in the evaluation.
 
 As the models have been trained on examination writings, the level predictions of other texts, e.g., written homework that has been compiled using reference tools (dictionaries, grammars), are less reliable. We aim to adapt the application for diverse writing situations.
+
+Note that the application does not store your data. However, it is advisable not to insert any sensitive personal data to the text field.
 
 Authors: Kais Allkivi-Metsoja, Kaisa Norak, Jaagup Kippar
