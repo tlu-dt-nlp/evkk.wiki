@@ -1,1 +1,0 @@
-This page describes the ethnographic interview process and the results.
