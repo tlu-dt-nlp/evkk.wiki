@@ -1,0 +1,1 @@
+Here are examples of prototypes that were created during ELLEs early design process.
