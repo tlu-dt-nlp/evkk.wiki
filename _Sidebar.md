@@ -5,4 +5,4 @@
 ## [User Stories](https://github.com/centre-for-educational-technology/evkk/wiki/User-Stories)
 ## [Prototypes](https://github.com/centre-for-educational-technology/evkk/wiki/Prototypes)
 ## [Demos](https://github.com/centre-for-educational-technology/evkk/wiki/Demos)
-## [Used Terminology](https://github.com/centre-for-educational-technology/evkk/wiki/Terminology)
+## [Terminology](https://github.com/centre-for-educational-technology/evkk/wiki/Terminology)
