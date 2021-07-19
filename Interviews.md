@@ -10,4 +10,4 @@ We mapped the users on six scales:
 * Anonymity
 * Presentation of results
 
-These scales are also depicted on the persona descriptions, with the exception of 'motivation' and 'anonymity' scales. We left those two out because they didn't give any insights for creating the differing personas. See the results of the interviews under Personas.
+These scales are also depicted on the persona descriptions, with the exception of 'motivation' and 'anonymity' scales. We left those two out because they didn't give any insights for creating the differing personas. You can see the results of the interviews under [Personas](https://github.com/centre-for-educational-technology/evkk/wiki/Personas).
