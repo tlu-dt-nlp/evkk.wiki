@@ -1,7 +1,7 @@
 Here are examples of prototypes that were created during ELLEs early design process. We created both low- and high-fidelity prototypes during autumn and winter 2020-2021.
 
 ## Low-Fidelity Prototypes
-Low-fidelity prototypes were created on paper and uploaded for testing to Marvel POP website. There it was possible to link the screens and allow the users to go through the tasks as if using a real website, albeit drawn on paper.
+Low-fidelity prototypes were created on paper and uploaded for testing to Marvel POP website. There it was possible to link the screens and allow the users to go through the tasks as if using a real website, albeit drawn on paper. Here are a few examples:
 
 ![Paper prototype examples](https://user-images.githubusercontent.com/34158491/126151327-e57678e5-a809-4d1b-80d9-d697c103beea.png)
 
@@ -11,7 +11,10 @@ _PS!_ The paper prototype testing was held virtually, however, if possible, it w
 ## High-Fidelity Prototypes
 When creating the high-fidelity prototype, we accounted for all the issues the users had in the previous sessions and tried to improve their experience. The high-fidelity prototypes were created in Figma and tested virtually with Google Meet, as was the case before. The testers could share their screen while going through the tasks and the results could be recorded with their permission.
 
-We created 3 high-fidelity prototypes: 2 for learners and 1 for language teachers and researchers. The learner prototypes were respectively in English and in Estonian.
+We created 3 high-fidelity prototypes: 2 for learners and 1 for language teachers and researchers. The learner prototypes were respectively in English and in Estonian. Here is an example of the high-fidelity prototype for learners who want to analyze their text for errors:
+
+![High-fidelity prototype for text correction screen](https://user-images.githubusercontent.com/34158491/126151811-d0b18348-f1ad-427e-b7fa-585f40907c98.png)
+
 The prototypes can be found and clicked through here:
 * [https://tinyurl.com/ELLE-opetajale](https://tinyurl.com/ELLE-opetajale)
 * [https://tinyurl.com/ELLE-oppija](https://tinyurl.com/ELLE-oppija)
