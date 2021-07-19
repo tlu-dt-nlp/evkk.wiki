@@ -3,6 +3,8 @@ Here are examples of prototypes that were created during ELLEs early design proc
 ## Low-Fidelity Prototypes
 Low-fidelity prototypes were created on paper and uploaded for testing to Marvel POP website. There it was possible to link the screens and allow the users to go through the tasks as if using a real website, albeit drawn on paper.
 
+![Paper prototype examples](![naidised](https://user-images.githubusercontent.com/34158491/126151327-e57678e5-a809-4d1b-80d9-d697c103beea.png))
+
 We tested the prototypes with 10 stakeholders and we found several issues to address. Most common issue was with the navigation. The users also wanted to reorder the menus and rename some terms used. Furthermore, we identified some parts of the site where they needed additional help and easily accessible explanations.
 _PS!_ The paper prototype testing was held virtually, however, if possible, it would be best to test paper prototypes in-person to find even more problematic areas earlier in the design process.
 
