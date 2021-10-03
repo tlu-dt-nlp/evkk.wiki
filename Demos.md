@@ -2,7 +2,7 @@ Here are the links to different demos showcasing some of the site's functionalit
 
 ## Tekstihindaja / Writing evaluation tool
 * [Tasemehindaja](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#tasemehindaja)
-* [Õigekirjakorrektor](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#õigekirjakorrektor)
+* [Õigekirjakorrektor](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#Õigekirjakorrektor)
 
 # Tasemehindaja
 
