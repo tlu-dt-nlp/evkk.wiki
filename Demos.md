@@ -1,10 +1,10 @@
 Here are the links to different demos showcasing some of the site's functionalities.
 
-## Tekstihindaja / Writing evaluation tool
+# Tekstihindaja / Writing evaluation tool
 * [Tasemehindaja](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#tasemehindaja)
 * [Õigekirjakorrektor](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#Õigekirjakorrektor)
 
-# Tasemehindaja
+## Tasemehindaja
 
 Link: http://minitorn.tlu.ee/~jaagup/oma/too/20/09/tasemed2.php
 
@@ -42,4 +42,4 @@ Note that the application does not store your data. However, it is advisable not
 
 Authors: Kais Allkivi-Metsoja, Kaisa Norak, Jaagup Kippar
 
-# Õigekirjakorrektor
+## Õigekirjakorrektor
