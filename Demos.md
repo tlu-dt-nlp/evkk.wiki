@@ -1,6 +1,10 @@
 Here are the links to different demos showcasing some of the site's functionalities.
 
 ## Tekstihindaja / Writing evaluation tool
+* [Tasemehindaja]()
+* [Õigekirjakorrektor]()
+
+# Tasemehindaja
 
 Link: http://minitorn.tlu.ee/~jaagup/oma/too/20/09/tasemed2.php
 
@@ -37,3 +41,5 @@ As the models have been trained on examination writings, the level predictions o
 Note that the application does not store your data. However, it is advisable not to insert any sensitive personal data to the text field.
 
 Authors: Kais Allkivi-Metsoja, Kaisa Norak, Jaagup Kippar
+
+# Õigekirjakorrektor
