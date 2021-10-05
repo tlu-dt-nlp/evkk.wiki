@@ -1,8 +1,9 @@
 Here are the links to different demos showcasing some of the site's functionalities.
 
 # Tekstihindaja / Writing Evaluation Tool
-* [Tasemehindaja](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#tasemehindaja)
-* [Õigekirjakorrektor](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#Õigekirjakorrektor)
+* [Tasemehindaja / Proficiency Evaluator](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#tasemehindaja)
+* [Õigekirjakorrektor / Spelling Corrector](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#Õigekirjakorrektor)
+* [Sõnasagedus & kontekst / Word Frequency & Context](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#Sõnasagedus)
 
 ## Tasemehindaja / Proficiency Evaluator
 
@@ -71,3 +72,5 @@ For more efficient correction of learner errors, we have added a text preprocess
 The spelling corrector can be used as a part of the Writing Evaluation Tool demo application, as a Python module and through an API. We have interfaced the speller with the lemmatizer of the Stanza NLP toolkit to enhance the detection of base forms (lemmas) of words that contain a spelling error.
 
 Authors: Marko Kollo, Kais Allkivi-Metsoja
+
+## Sõnasagedus
