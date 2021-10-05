@@ -7,6 +7,10 @@ Here are the links to different demos showcasing some of the site's functionalit
 **Keeletööriistad / Language Analysis Tools**
 * [Sõnasagedus & kontekst / Word Frequency & Context](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#s%C3%B5nasagedus--kontekst--word-frequency--context)
 
+
+***
+
+
 # Tekstihindaja / Writing Evaluation Tool
 
 ## Tasemehindaja / Proficiency Evaluator
