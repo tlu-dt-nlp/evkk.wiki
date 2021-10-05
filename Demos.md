@@ -49,3 +49,25 @@ Link: https://github.com/mrkkollo/evkk-api
 Online demo: http://minitorn.tlu.ee/~jaagup/oma/too/20/09/tasemed2.php
  
 Eesti keele statistilise õigekirjakorrektori prototüüp suudab võrreldes reeglipõhise Vabamorfi spelleriga täpsemini parandada eesti keele õppijate vigaselt kirjutatud sõnu. Nimelt erinevad keeleõppijatele omased täheortograafia vead (nt hääldusvigadest tulenev kirjapilt, täpitähtede vigane kasutus) emakeelekõnelejate tüüpilistest eksimustest.
+
+Statistikapõhise õigekirjakorrektori aluseks on valitud Jamspelli algoritm, mis arvestab sõnade kontekstiga. Nii võimaldab see parandada ka vigast kirjapilti, mis on samakõlaline mõne eesti keeles olemas oleva sõnaga ilm oli *vaga ~ väga ilus). Õige parandus pakutakse enamasti põhivariandina, samas kui Vabamorfi speller ja Jamspelli kõrval katsetatud Peter Norvigi algoritm annavad sobiva paranduse sageli rööpvariandina, mis tuleks kasutajal valida käsitsi. Samuti teeb Jamspell vähem tarbetuid parandusi ning parandab aeg-ajalt ka vormi- ja sõnavalikut (nt tema *endi ~ enda kätes, *ennem ~ enne kui uskuda).
+
+Korrektuurimudeli treeningmaterjal on võetud Eesti keele ühendkorpuse 2019. aasta versioonist. Seni oleme korrektorit testinud 9248-sõnalise tekstivalimiga, mis sisaldab A2-, B1-, B2- ja C1-taseme eksamikirjutisi (umbes 2000–3000 sõna taseme kohta). Täheortograafia vigu oli 302, kui jätta kõrvale suure algustähe kasutuse ja nimede õigekirja vead. Jamspelli mudel leidis üles 67% vigadest (Vabamorf 73%). Tehtud parandustest olid korrektsed 76%, rööpparandusi arvestades 78% (Vabamorfil vastavalt 50% ja 71%). Kokkuvõttes parandas Jamspell kõigist vigastest sõnadest esimesel katsel õigesti 51% (Vabamorf 37%).
+
+Selleks, et keeleõppijate vigu veelgi tõhusamalt parandada, oleme Jamspellile lisanud teksti eeltöötlemise võimaluse. Näiteks saab määrata, et sõna musiika asendataks alati sõnaga muusika (Jamspell pakub paranduseks mustika). Koostame eeltöötluse jaoks Eesti vahekeele korpuse (EVKK) põhjal keeleõppijatele omaste õigekirjavigade ja nende paranduste loendit. Sealjuures arvestame nii vea sagedusega kui ka sellega, kas korrektor suudab vea iseseisvalt parandada või mitte.
+
+Korrektorit saab kasutada veebis Tekstihindaja demorakenduse osana, Pythoni moodulina ja veebiserveri rakendusliidese (API) kaudu. Oleme korrektori liidestanud Stanza keeletöötluspaketti kuuluva lemmatiseerijaga ehk sõnade algvormistajaga, nii et lemmatiseerija sisendiks on korrigeeritud tekst – see võimaldab vigaste sõnade algvorme täpsemini määrata.
+
+* * *
+
+Our statistical spelling corrector prototype for Estonian can more accurately correct misspellings in Estonian learner texts than the rule-based open-source speller Vabamorf. Namely, learners often make spelling mistakes that are not typical to native speakers (e.g., errors caused by pronunciation, excessive or missing diacritics).
+
+The application uses the Jamspell algorithm, which takes into account the context of words and is thus able to correct errors in words that are homonymous with actual Estonian words (e.g., vaga ʽpious, still’ ~ väga ʽvery’). Jamspell mostly offers an accurate correction as the main spelling suggestion, while Vabamorf and Peter Norvig’s statistical algorithm tested for comparison often propose the correct variant as one of the additional suggestions that the user would have to choose manually. Furthermore, Jamspell makes fewer unnecessary corrections, and sometimes corrects errors in the choice of word or inflectional form.
+
+The correction model has been trained on a subset of Estonian National Corpus 2019. We have tested the spelling corrector on a 9,248-word text sample containing Estonian proficiency examination writings (approximately 2,000–3,000 words per levels A2, B1, B2 and C1). There were 302 spelling errors in the sample, leaving aside some misspelled names and capitalization errors. The Jamspell model detected 67% of the errors (Vabamorf detected 73%). Out of the proposed corrections, 76% were accurate on the first attempt. Considering parallel suggestions raised the correction accuracy only to 78% (Vabamorf’s main correction accuracy was 50% and overall accuracy 71%). All in all, 51% of errors were corrected on the first attempt (37% when using Vabamorf).
+
+For more efficient correction of learner errors, we have added a text preprocessing option that allows to replace common misspellings with predefined corrections. We are compiling an error-correction list based on the Estonian Interlanguage Corpus (EIC), taking into consideration the frequency of spelling errors and whether they prove to be problematic for the spell checker.
+
+The spelling corrector can be used as a part of the Writing Evaluation Tool demo application, as a Python module and through an API. We have interfaced the speller with the lemmatizer of the Stanza NLP toolkit to enhance the detection of base forms (lemmas) of words that contain a spelling error.
+
+Authors: Marko Kollo, Kais Allkivi-Metsoja
