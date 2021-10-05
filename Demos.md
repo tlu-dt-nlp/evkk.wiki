@@ -5,7 +5,7 @@ Here are the links to different demos showcasing some of the site's functionalit
 * [Õigekirjakorrektor / Spelling Corrector](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#%C3%95igekirjakorrektor--spelling-corrector)
 
 **Keeletööriistad / Language Analysis Tools**
-* [Sõnasagedus & kontekst / Word Frequency & Context](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#Sõnasagedus)
+* [Sõnasagedus & kontekst / Word Frequency & Context](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#s%C3%B5nasagedus--kontekst--word-frequency--context)
 
 # Tekstihindaja / Writing Evaluation Tool
 
