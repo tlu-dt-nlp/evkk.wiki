@@ -65,12 +65,34 @@ Our statistical spelling corrector prototype for Estonian can more accurately co
 
 The application uses the Jamspell algorithm, which takes into account the context of words and is thus able to correct errors in words that are homonymous with actual Estonian words (e.g., vaga ʽpious, still’ ~ väga ʽvery’). Jamspell mostly offers an accurate correction as the main spelling suggestion, while Vabamorf and Peter Norvig’s statistical algorithm tested for comparison often propose the correct variant as one of the additional suggestions that the user would have to choose manually. Furthermore, Jamspell makes fewer unnecessary corrections, and sometimes corrects errors in the choice of word or inflectional form.
 
-The correction model has been trained on a subset of Estonian National Corpus 2019. We have tested the spelling corrector on a 9,248-word text sample containing Estonian proficiency examination writings (approximately 2,000–3,000 words per levels A2, B1, B2 and C1). There were 302 spelling errors in the sample, leaving aside some misspelled names and capitalization errors. The Jamspell model detected 67% of the errors (Vabamorf detected 73%). Out of the proposed corrections, 76% were accurate on the first attempt. Considering parallel suggestions raised the correction accuracy only to 78% (Vabamorf’s main correction accuracy was 50% and overall accuracy 71%). All in all, 51% of errors were corrected on the first attempt (37% when using Vabamorf).
+The correction model has been trained on a subset of Estonian National Corpus 2019. We have tested the spelling corrector on a 9,248-word text sample containing Estonian proficiency examination writings (approximately 2,000–3,000 words per levels A2, B1, B2, and C1). There were 302 spelling errors in the sample, leaving aside some misspelled names and capitalization errors. The Jamspell model detected 67% of the errors (Vabamorf detected 73%). Out of the proposed corrections, 76% were accurate on the first attempt. Considering parallel suggestions raised the correction accuracy only to 78% (Vabamorf’s main correction accuracy was 50% and overall accuracy 71%). All in all, 51% of errors were corrected on the first attempt (37% when using Vabamorf).
 
-For more efficient correction of learner errors, we have added a text preprocessing option that allows to replace common misspellings with predefined corrections. We are compiling an error-correction list based on the Estonian Interlanguage Corpus (EIC), taking into consideration the frequency of spelling errors and whether they prove to be problematic for the spell checker.
+For more efficient correction of learner errors, we have added a text preprocessing option that allows replacing common misspellings with predefined corrections. We are compiling an error-correction list based on the Estonian Interlanguage Corpus (EIC), taking into consideration the frequency of spelling errors and whether they prove to be problematic for the spell checker.
 
-The spelling corrector can be used as a part of the Writing Evaluation Tool demo application, as a Python module and through an API. We have interfaced the speller with the lemmatizer of the Stanza NLP toolkit to enhance the detection of base forms (lemmas) of words that contain a spelling error.
+The spelling corrector can be used as a part of the Writing Evaluation Tool demo application, as a Python module, and through an API. We have interfaced the speller with the lemmatizer of the Stanza NLP toolkit to enhance the detection of base forms (lemmas) of words that contain a spelling error.
 
 Authors: Marko Kollo, Kais Allkivi-Metsoja
 
-## Sõnasagedus
+## Sõnasagedus & kontekst / Word Frequency & Context
+
+Link: https://evkk.tlu.ee/sonarakendus/home.html 
+
+Veebirakenduse abil saab koostada tekstis esinevate sõnade loendi, järjestada sõnu sageduse alusel ja tähestikuliselt, kuvada sõnade algvormid ja vaadata sõnade kasutuskontekste. Konteksti piiritledes saab kasutaja valida, kui mitut eelnevat ja järgnevat sõna või lauset ta näha soovib. Kasutada saab ka sõnaotsingut.
+
+Rakendus pakub tuge uurijatele ja õpetajatele tekstide sõnavarast ülevaate saamisel. Samas aitab see eesti keele kui emakeele ja teise keele õppijatel saada aimu sellest, kui sageli ja kuidas sõnu erinevates tekstides kasutatakse. 
+
+Keeleõppijatest lähtudes on lisatud võimalus vaadata sõnade tähendust EKI Sõnaveebist ja tõlkida sõna inglise, vene, saksa, soome, läti või leedu keelde Tartu Ülikooli Neurotõlke abil.
+
+Analüüsida saab nii EVKK kogusse kuuluvaid tekste kui ka enda valitud tekste, mille saab failina üles laadida või sisestada tekstiväljale.
+
+* * *
+
+This web application generates a list of words found in analyzed text documents and allows one to view them together with their context. The wordlist can be sorted by frequency or alphabetically. It can contain all word forms (types) or base forms (lemmas). For displaying the context, the number of preceding and following words or sentences can be chosen. There is also a word search option.
+
+The application can give researchers and teachers an overview of the vocabulary in given text material. At the same time, it can help learners of Estonian as a first and second language to acquire Estonian vocabulary by seeing how frequently and in which contexts words appear in various texts. 
+
+Language learners can check the word meanings in an online dictionary Sõnaveeb (WordWeb by the Institute of the Estonian Language) and translate words into several languages (English, Russian, German, Finnish, Latvian, and Lithuanian) using the machine translation engine Neurotõlge developed in the University of Tartu.
+
+It is possible to analyze the texts from the EIC corpus as well as any other texts either uploaded from files or inserted into the text field.
+
+Authors: Harli Kodasma, Liis Paur, Ekke Alar Toomingas, Klaus Martin Vare
