@@ -1,10 +1,10 @@
 Here are the links to different demos showcasing some of the site's functionalities.
 
-Tekstihindaja / Writing Evaluation Tool
+**Tekstihindaja / Writing Evaluation Tool**
 * [Tasemehindaja / Proficiency Evaluator](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#tasemehindaja--proficiency-evaluator)
-* [Õigekirjakorrektor / Spelling Corrector](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#Õigekirjakorrektor)
+* [Õigekirjakorrektor / Spelling Corrector](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#%C3%95igekirjakorrektor--spelling-corrector)
 
-Keeletööriistad / Language Analysis Tools
+**Keeletööriistad / Language Analysis Tools**
 * [Sõnasagedus & kontekst / Word Frequency & Context](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#Sõnasagedus)
 
 # Tekstihindaja / Writing Evaluation Tool
