@@ -1,10 +1,10 @@
 Here are the links to different demos showcasing some of the site's functionalities.
 
-# Tekstihindaja / Writing evaluation tool
+# Tekstihindaja / Writing Evaluation Tool
 * [Tasemehindaja](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#tasemehindaja)
 * [Õigekirjakorrektor](https://github.com/centre-for-educational-technology/evkk/wiki/Demos#Õigekirjakorrektor)
 
-## Tasemehindaja
+## Tasemehindaja / Proficiency Evaluator
 
 Link: http://minitorn.tlu.ee/~jaagup/oma/too/20/09/tasemed2.php
 
@@ -42,4 +42,10 @@ Note that the application does not store your data. However, it is advisable not
 
 Authors: Kais Allkivi-Metsoja, Kaisa Norak, Jaagup Kippar
 
-## Õigekirjakorrektor
+## Õigekirjakorrektor / Spelling Corrector
+
+Link: https://github.com/mrkkollo/evkk-api
+
+Online demo: http://minitorn.tlu.ee/~jaagup/oma/too/20/09/tasemed2.php
+ 
+Eesti keele statistilise õigekirjakorrektori prototüüp suudab võrreldes reeglipõhise Vabamorfi spelleriga täpsemini parandada eesti keele õppijate vigaselt kirjutatud sõnu. Nimelt erinevad keeleõppijatele omased täheortograafia vead (nt hääldusvigadest tulenev kirjapilt, täpitähtede vigane kasutus) emakeelekõnelejate tüüpilistest eksimustest.
