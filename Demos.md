@@ -15,7 +15,7 @@ Here are the links to different demos showcasing some of the site's functionalit
 
 ## Tasemehindaja / Proficiency Evaluator
 
-Link: http://minitorn.tlu.ee/~jaagup/oma/too/20/09/tasemed2.php
+Link: https://evkk.tlu.ee/correction
 
 Demorakendus prognoosib eestikeelse teksti vastavust riiklikult hinnatavatele keeleoskustasemetele: A2 - esmane keeleoskus, B1 - suhtluslävi, B2 - edasijõudnu, C1 - vaba suhtlus.
 
@@ -55,7 +55,7 @@ Authors: Kais Allkivi-Metsoja, Kaisa Norak, Jaagup Kippar
 
 Link: https://github.com/mrkkollo/evkk-api
 
-Online demo: http://minitorn.tlu.ee/~jaagup/oma/too/20/09/tasemed2.php
+Online demo: https://evkk.tlu.ee/correction
  
 Eesti keele statistilise õigekirjakorrektori prototüüp suudab võrreldes reeglipõhise Vabamorfi spelleriga täpsemini parandada eesti keele õppijate vigaselt kirjutatud sõnu. Nimelt erinevad keeleõppijatele omased täheortograafia vead (nt hääldusvigadest tulenev kirjapilt, täpitähtede vigane kasutus) emakeelekõnelejate tüüpilistest eksimustest.
 
